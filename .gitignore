@@ -1,0 +1,8 @@
+# Ignore OS / editor artifacts
+Thumbs.db
+.DS_Store
+*.log
+
+# If you later add tooling
+node_modules/
+.env
